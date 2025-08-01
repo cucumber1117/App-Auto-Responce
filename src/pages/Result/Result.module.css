@@ -1,0 +1,48 @@
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: sans-serif;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .listItem {
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    border-left: 5px solid #007bff;
+  }
+  
+  .label {
+    display: inline-block;
+    width: 80px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .error {
+    color: red;
+    text-align: center;
+    margin-top: 50px;
+  }
+  
+  .loading {
+    color: #007bff;
+    text-align: center;
+    margin-top: 50px;
+  }
+  
